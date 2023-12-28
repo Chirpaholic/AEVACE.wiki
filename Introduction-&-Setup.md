@@ -36,3 +36,7 @@ Weapons > "Cycle Throw Items" - Rebind to 5
 Multiplayer > "Push To Talk" - Unbind completely
 
 Finally, you're ready to test and verify that everything is in working order. Note that you've finished reading this in the #onboarding channel and we'll find a good time to test TFAR and run you through a basic in-game tutorial.
+
+Teamspeak Info:
+IP: da7e.teamspeak.host
+Password: egg
