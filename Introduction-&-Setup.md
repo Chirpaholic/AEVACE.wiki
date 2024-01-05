@@ -7,11 +7,11 @@ Second, Arma can get pretty bulky between the normal install and mods: Be sure t
 
 **Importing Modlists:**
 You'll be doing this a lot and it's good to get your mods downloaded while you do everything else below. 
-The first pin in the #Onboarding channel is an HTML file labeled 'CEV ACE'. Download this, then open the Arma 3 launcher.
-In the launcher, navigate to the Mods section. In the top left click 'Preset', in the bottom choose 'Import', select and open CEV ACE. If prompted, choose overwrite and then agree to download the mods.
-Once the mods are done re-open the Preset menu, choose 'Save As', and name the modlist CEV ACE. This is not the only modlist we use, but it has all of the most common mods.
+The first pin in the #Onboarding channel is an HTML file labeled "AEV Complete". Download this, then open the Arma 3 launcher.
+In the launcher, navigate to the Mods section. In the top left click "Preset", in the bottom choose "Import", select and open "AEV Complete". If prompted, choose overwrite and then agree to download the mods.
+Once the mods are done re-open the Preset menu, choose "Save As", and name the modlist "AEV Complete". This is not the only modlist we use, but it has all of the most common mods.
 A reference picture is linked [here.](https://imgur.com/FVMZIf8)
-**Important Note:** Arma does not disable the mods you have loaded when you import a modlist. Before you import a modlist you should choose 'Unload all'. Our modlists change frequently, and different modlists are often used for different ops.
+**Important Note:** Arma does not disable the mods you have loaded when you import a modlist. If an operation uses a custom modlist, you should choose 'Unload All' before you import it.
 
 **Setting up Teamspeak:** 
 First, download and install the Teamspeak 3 client here: https://teamspeak.com/en/downloads/#ts3client
